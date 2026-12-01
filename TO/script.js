@@ -8,4 +8,4 @@ const Head = document.getElementById("IDHEAD");
 Head.addEventListener("mouseover", function() {this.style.backgroundColor = "blue"});
 Head.addEventListener("mouseout", function(){this.style.backgroundColor = ""});
 
-document.getElementById("ID1").addEventListener("click", function(){document.getElementById("ID1").innertext="Ouch"});
+document.getElementById("ID1").addEventListener("click", function(){document.getElementById("ID1").innerText="Ouch"});
