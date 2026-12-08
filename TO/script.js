@@ -9,3 +9,8 @@ Head.addEventListener("mouseover", function() {this.style.backgroundColor = "blu
 Head.addEventListener("mouseout", function(){this.style.backgroundColor = ""});
 
 document.getElementById("ID1").addEventListener("click", function(){document.getElementById("ID1").innerText="Ouch"});
+
+form.addEventListener("submit", function () { 
+  alert("Your data has not been submitted")
+});
+
