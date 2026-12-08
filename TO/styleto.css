@@ -1,7 +1,5 @@
-.Heading {color: blue;}
-
+header{color: blue};
+main{background-color: #242124};
 p, body {
-  background-color: #242124;
-
-  color: #FFFFFF;
-}
+  background-color: #242124};
+nav {color: "black"; background-color: "White"};
