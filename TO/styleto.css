@@ -1,5 +1,13 @@
-header{color: blue};
-main{background-color: #242124};
+header{
+  color: blue
+};
+main{
+  background-color: #242124
+};
 p, body {
-  background-color: #242124};
-nav {color: "black"; background-color: "White"};
+  background-color: #242124
+};
+nav {
+  color: "black";
+  background-color: "White"
+};
