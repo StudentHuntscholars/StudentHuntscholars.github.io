@@ -1,13 +1,10 @@
 header{
   color: blue
 };
-main{
+body{
   background-color: #242124
 };
-p, body {
-  background-color: #242124
-};
-nav {
-  color: "black";
-  background-color: "White"
-};
+/*nav {
+  color: black;
+  background-color: white
+};*/
